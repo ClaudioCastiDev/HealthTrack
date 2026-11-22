@@ -10,7 +10,7 @@ Proyecto grupal de 2 integrantes.
 - Ubicación del ejercicio con GPS
 
 ## Tecnologías
-Kotlin · Jetpack Compose · Navigation Compose · MVVM · Room · StateFlow · CameraX · Fused Location
+Kotlin · Jetpack Compose · Navigation Compose · MVVM · Room · StateFlow · Coil · Fused Location
 
 ## Gestión del proyecto
 El trabajo se organizó con un tablero Kanban.
